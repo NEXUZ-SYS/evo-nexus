@@ -35,6 +35,24 @@
     "intercom": {
       "type": "http",
       "url": "https://mcp.intercom.com/mcp"
+    },
+    "dotcontext": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@dotcontext/cli@latest",
+        "--lang",
+        "pt-BR",
+        "mcp"
+      ],
+      "env": {}
+    },
+    "mempalace": {
+      "command": "python",
+      "args": [
+        "-m",
+        "mempalace.mcp_server"
+      ]
     }
   }
 }

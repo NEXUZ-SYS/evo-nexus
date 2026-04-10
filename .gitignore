@@ -103,3 +103,5 @@ site/lib/
 # ── User-specific data ───────────
 mempalace.yaml
 entities.json
+dashboard/frontend/package-lock.json
+.history/
