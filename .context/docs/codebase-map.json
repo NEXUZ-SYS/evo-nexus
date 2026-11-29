@@ -1,0 +1,1300 @@
+{
+  "version": "1.0.0",
+  "generated": "2026-04-10T00:09:04.284Z",
+  "stack": {
+    "primaryLanguage": "typescript",
+    "languages": [
+      "python",
+      "typescript",
+      "javascript"
+    ],
+    "frameworks": [],
+    "buildTools": [
+      "docker",
+      "docker-compose"
+    ],
+    "testFrameworks": [],
+    "packageManager": null,
+    "isMonorepo": false,
+    "hasDocker": true,
+    "hasCI": true
+  },
+  "structure": {
+    "totalFiles": 354,
+    "rootPath": ".",
+    "topDirectories": [
+      {
+        "name": "__pycache__",
+        "fileCount": 2,
+        "description": "Module directory"
+      },
+      {
+        "name": "ADWs",
+        "fileCount": 34,
+        "description": "Adw definitions"
+      },
+      {
+        "name": "backups",
+        "fileCount": 1,
+        "description": "Backup definitions"
+      },
+      {
+        "name": "cli",
+        "fileCount": 3,
+        "description": "Module directory"
+      },
+      {
+        "name": "community",
+        "fileCount": 0,
+        "description": "Module directory"
+      },
+      {
+        "name": "config",
+        "fileCount": 1,
+        "description": "Configuration files"
+      },
+      {
+        "name": "courses",
+        "fileCount": 0,
+        "description": "Course definitions"
+      },
+      {
+        "name": "daily-logs",
+        "fileCount": 0,
+        "description": "AI/LLM integration"
+      },
+      {
+        "name": "dashboard",
+        "fileCount": 100,
+        "description": "Module directory"
+      },
+      {
+        "name": "data",
+        "fileCount": 0,
+        "description": "Module directory"
+      },
+      {
+        "name": "docs",
+        "fileCount": 86,
+        "description": "Documentation files"
+      },
+      {
+        "name": "finance",
+        "fileCount": 0,
+        "description": "Module directory"
+      },
+      {
+        "name": "meetings",
+        "fileCount": 0,
+        "description": "Meeting definitions"
+      },
+      {
+        "name": "projects",
+        "fileCount": 0,
+        "description": "Project definitions"
+      },
+      {
+        "name": "public",
+        "fileCount": 6,
+        "description": "Public static assets"
+      },
+      {
+        "name": "site",
+        "fileCount": 86,
+        "description": "Module directory"
+      },
+      {
+        "name": "social",
+        "fileCount": 0,
+        "description": "Module directory"
+      },
+      {
+        "name": "social-auth",
+        "fileCount": 19,
+        "description": "Module directory"
+      },
+      {
+        "name": "strategy",
+        "fileCount": 0,
+        "description": "Module directory"
+      },
+      {
+        "name": "workspace",
+        "fileCount": 0,
+        "description": "Module directory"
+      }
+    ],
+    "languageDistribution": [
+      {
+        "extension": ".tsx",
+        "count": 95
+      },
+      {
+        "extension": ".md",
+        "count": 70
+      },
+      {
+        "extension": ".py",
+        "count": 69
+      },
+      {
+        "extension": ".png",
+        "count": 38
+      },
+      {
+        "extension": ".pyc",
+        "count": 36
+      },
+      {
+        "extension": ".json",
+        "count": 12
+      },
+      {
+        "extension": ".ts",
+        "count": 7
+      },
+      {
+        "extension": ".svg",
+        "count": 4
+      },
+      {
+        "extension": ".html",
+        "count": 3
+      },
+      {
+        "extension": ".yml",
+        "count": 2
+      }
+    ]
+  },
+  "architecture": {
+    "layers": [
+      {
+        "name": "Config",
+        "description": "Configuration and constants",
+        "directories": [
+          "site",
+          "dashboard/frontend"
+        ],
+        "symbolCount": 1,
+        "dependsOn": []
+      },
+      {
+        "name": "Utils",
+        "description": "Shared utilities and helpers",
+        "directories": [
+          "site/src/lib"
+        ],
+        "symbolCount": 1,
+        "dependsOn": []
+      },
+      {
+        "name": "Controllers",
+        "description": "Request handling and routing",
+        "directories": [
+          "dashboard/frontend/src/lib",
+          "dashboard/backend/routes"
+        ],
+        "symbolCount": 140,
+        "dependsOn": []
+      },
+      {
+        "name": "Components",
+        "description": "UI components and views",
+        "directories": [
+          "site/src/pages",
+          "site/src/components/ui",
+          "dashboard/frontend/src/pages",
+          "dashboard/frontend/src/components",
+          "ADWs/routines",
+          "ADWs/routines/examples"
+        ],
+        "symbolCount": 137,
+        "dependsOn": [
+          "Controllers",
+          "Config"
+        ]
+      },
+      {
+        "name": "Models",
+        "description": "Data structures and domain objects",
+        "directories": [
+          "dashboard/backend"
+        ],
+        "symbolCount": 14,
+        "dependsOn": []
+      },
+      {
+        "name": "Services",
+        "description": "Business logic and orchestration",
+        "directories": [
+          "dashboard/backend/routes"
+        ],
+        "symbolCount": 7,
+        "dependsOn": []
+      }
+    ],
+    "patterns": [],
+    "entryPoints": [
+      "site/src/main.tsx",
+      "dashboard/frontend/src/main.tsx"
+    ],
+    "mainEntryPoints": [],
+    "moduleExports": [
+      "site/src/main.tsx",
+      "dashboard/frontend/src/main.tsx"
+    ]
+  },
+  "symbols": {
+    "classes": [
+      {
+        "name": "AuditLog",
+        "kind": "class",
+        "file": "dashboard/backend/models.py",
+        "line": 48,
+        "exported": true
+      },
+      {
+        "name": "Role",
+        "kind": "class",
+        "file": "dashboard/backend/models.py",
+        "line": 318,
+        "exported": true
+      },
+      {
+        "name": "RuntimeConfig",
+        "kind": "class",
+        "file": "dashboard/backend/models.py",
+        "line": 283,
+        "exported": true
+      },
+      {
+        "name": "RuntimeContext",
+        "kind": "class",
+        "file": "dashboard/backend/licensing.py",
+        "line": 169,
+        "exported": true
+      },
+      {
+        "name": "ScheduledTask",
+        "kind": "class",
+        "file": "dashboard/backend/models.py",
+        "line": 148,
+        "exported": true
+      },
+      {
+        "name": "System",
+        "kind": "class",
+        "file": "dashboard/backend/models.py",
+        "line": 293,
+        "exported": true
+      },
+      {
+        "name": "Trigger",
+        "kind": "class",
+        "file": "dashboard/backend/models.py",
+        "line": 185,
+        "exported": true
+      },
+      {
+        "name": "TriggerExecution",
+        "kind": "class",
+        "file": "dashboard/backend/models.py",
+        "line": 249,
+        "exported": true
+      },
+      {
+        "name": "User",
+        "kind": "class",
+        "file": "dashboard/backend/models.py",
+        "line": 13,
+        "exported": true
+      }
+    ],
+    "interfaces": [
+      {
+        "name": "BadgeProps",
+        "kind": "interface",
+        "file": "site/src/components/ui/badge.tsx",
+        "line": 33,
+        "exported": true
+      },
+      {
+        "name": "ButtonProps",
+        "kind": "interface",
+        "file": "site/src/components/ui/button.tsx",
+        "line": 45,
+        "exported": true
+      },
+      {
+        "name": "ActiveAgent",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Overview.tsx",
+        "line": 44,
+        "exported": false
+      },
+      {
+        "name": "Agent",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Agents.tsx",
+        "line": 25,
+        "exported": false
+      },
+      {
+        "name": "AgentMeta",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Memory.tsx",
+        "line": 34,
+        "exported": false
+      },
+      {
+        "name": "AgentMeta",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Agents.tsx",
+        "line": 34,
+        "exported": false
+      },
+      {
+        "name": "AuditEntry",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Audit.tsx",
+        "line": 5,
+        "exported": false
+      },
+      {
+        "name": "AuthContextType",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/context/AuthContext.tsx",
+        "line": 15,
+        "exported": false
+      },
+      {
+        "name": "BackupConfig",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Backups.tsx",
+        "line": 24,
+        "exported": false
+      },
+      {
+        "name": "BackupEntry",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Backups.tsx",
+        "line": 17,
+        "exported": false
+      },
+      {
+        "name": "BackupManifest",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Backups.tsx",
+        "line": 8,
+        "exported": false
+      },
+      {
+        "name": "Breadcrumb",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Reports.tsx",
+        "line": 22,
+        "exported": false
+      },
+      {
+        "name": "ClaudeSession",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Chat.tsx",
+        "line": 12,
+        "exported": false
+      },
+      {
+        "name": "CostData",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Costs.tsx",
+        "line": 9,
+        "exported": false
+      },
+      {
+        "name": "DocChild",
+        "kind": "interface",
+        "file": "site/src/pages/Docs.tsx",
+        "line": 21,
+        "exported": false
+      },
+      {
+        "name": "DocEntry",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Docs.tsx",
+        "line": 9,
+        "exported": false
+      },
+      {
+        "name": "DocSection",
+        "kind": "interface",
+        "file": "site/src/pages/Docs.tsx",
+        "line": 26,
+        "exported": false
+      },
+      {
+        "name": "DocSection",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Docs.tsx",
+        "line": 16,
+        "exported": false
+      },
+      {
+        "name": "DocsIndex",
+        "kind": "interface",
+        "file": "site/src/pages/Docs.tsx",
+        "line": 31,
+        "exported": false
+      },
+      {
+        "name": "EnvEntry",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Config.tsx",
+        "line": 14,
+        "exported": false
+      },
+      {
+        "name": "Execution",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Triggers.tsx",
+        "line": 23,
+        "exported": false
+      },
+      {
+        "name": "FileEntry",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Files.tsx",
+        "line": 5,
+        "exported": false
+      },
+      {
+        "name": "GlobalFile",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Memory.tsx",
+        "line": 22,
+        "exported": false
+      },
+      {
+        "name": "HealthBadgeProps",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/components/HealthBadge.tsx",
+        "line": 1,
+        "exported": false
+      },
+      {
+        "name": "Integration",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Integrations.tsx",
+        "line": 19,
+        "exported": false
+      },
+      {
+        "name": "MemoryData",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/Memory.tsx",
+        "line": 28,
+        "exported": false
+      },
+      {
+        "name": "MemoryFile",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/AgentDetail.tsx",
+        "line": 7,
+        "exported": false
+      },
+      {
+        "name": "MetricCardProps",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/components/MetricCard.tsx",
+        "line": 3,
+        "exported": false
+      },
+      {
+        "name": "MiningStatus",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/pages/MemPalace.tsx",
+        "line": 6,
+        "exported": false
+      },
+      {
+        "name": "NavGroup",
+        "kind": "interface",
+        "file": "dashboard/frontend/src/components/Sidebar.tsx",
+        "line": 27,
+        "exported": false
+      }
+    ],
+    "functions": [
+      {
+        "name": "activate",
+        "kind": "function",
+        "file": "dashboard/backend/licensing.py",
+        "line": 155,
+        "exported": true
+      },
+      {
+        "name": "add_source",
+        "kind": "function",
+        "file": "dashboard/backend/routes/mempalace.py",
+        "line": 169,
+        "exported": true
+      },
+      {
+        "name": "all_platforms_with_accounts",
+        "kind": "function",
+        "file": "social-auth/env_manager.py",
+        "line": 248,
+        "exported": true
+      },
+      {
+        "name": "api_agents_active",
+        "kind": "function",
+        "file": "dashboard/backend/app.py",
+        "line": 193,
+        "exported": true
+      },
+      {
+        "name": "api_version",
+        "kind": "function",
+        "file": "dashboard/backend/app.py",
+        "line": 187,
+        "exported": true
+      },
+      {
+        "name": "api_version_check",
+        "kind": "function",
+        "file": "dashboard/backend/app.py",
+        "line": 221,
+        "exported": true
+      },
+      {
+        "name": "ask",
+        "kind": "function",
+        "file": "setup.py",
+        "line": 100,
+        "exported": true
+      },
+      {
+        "name": "ask_bool",
+        "kind": "function",
+        "file": "setup.py",
+        "line": 106,
+        "exported": true
+      },
+      {
+        "name": "ask_multi",
+        "kind": "function",
+        "file": "setup.py",
+        "line": 114,
+        "exported": true
+      },
+      {
+        "name": "audit",
+        "kind": "function",
+        "file": "dashboard/backend/models.py",
+        "line": 408,
+        "exported": true
+      },
+      {
+        "name": "auth_middleware",
+        "kind": "function",
+        "file": "dashboard/backend/app.py",
+        "line": 87,
+        "exported": true
+      },
+      {
+        "name": "AuthProvider",
+        "kind": "function",
+        "file": "dashboard/frontend/src/context/AuthContext.tsx",
+        "line": 34,
+        "exported": true
+      },
+      {
+        "name": "auto_register_if_needed",
+        "kind": "function",
+        "file": "dashboard/backend/licensing.py",
+        "line": 258,
+        "exported": true
+      },
+      {
+        "name": "backup_config",
+        "kind": "function",
+        "file": "dashboard/backend/routes/backups.py",
+        "line": 162,
+        "exported": true
+      },
+      {
+        "name": "backup_local",
+        "kind": "function",
+        "file": "backup.py",
+        "line": 155,
+        "exported": true
+      },
+      {
+        "name": "backup_s3_upload",
+        "kind": "function",
+        "file": "backup.py",
+        "line": 339,
+        "exported": true
+      },
+      {
+        "name": "backup_status",
+        "kind": "function",
+        "file": "dashboard/backend/routes/backups.py",
+        "line": 88,
+        "exported": true
+      },
+      {
+        "name": "banner",
+        "kind": "function",
+        "file": "setup.py",
+        "line": 26,
+        "exported": true
+      },
+      {
+        "name": "banner",
+        "kind": "function",
+        "file": "backup.py",
+        "line": 64,
+        "exported": true
+      },
+      {
+        "name": "banner",
+        "kind": "function",
+        "file": "ADWs/runner.py",
+        "line": 303,
+        "exported": true
+      },
+      {
+        "name": "browse",
+        "kind": "function",
+        "file": "dashboard/backend/routes/files.py",
+        "line": 31,
+        "exported": true
+      },
+      {
+        "name": "callback",
+        "kind": "function",
+        "file": "social-auth/auth/youtube.py",
+        "line": 83,
+        "exported": true
+      },
+      {
+        "name": "callback",
+        "kind": "function",
+        "file": "social-auth/auth/twitter.py",
+        "line": 69,
+        "exported": true
+      },
+      {
+        "name": "callback",
+        "kind": "function",
+        "file": "social-auth/auth/twitch.py",
+        "line": 96,
+        "exported": true
+      },
+      {
+        "name": "callback",
+        "kind": "function",
+        "file": "social-auth/auth/tiktok.py",
+        "line": 37,
+        "exported": true
+      },
+      {
+        "name": "callback",
+        "kind": "function",
+        "file": "social-auth/auth/linkedin.py",
+        "line": 45,
+        "exported": true
+      },
+      {
+        "name": "callback",
+        "kind": "function",
+        "file": "social-auth/auth/instagram.py",
+        "line": 46,
+        "exported": true
+      },
+      {
+        "name": "cancel_task",
+        "kind": "function",
+        "file": "dashboard/backend/routes/tasks.py",
+        "line": 123,
+        "exported": true
+      },
+      {
+        "name": "change_password",
+        "kind": "function",
+        "file": "dashboard/backend/routes/auth_routes.py",
+        "line": 199,
+        "exported": true
+      },
+      {
+        "name": "check_prerequisites",
+        "kind": "function",
+        "file": "setup.py",
+        "line": 34,
+        "exported": true
+      }
+    ],
+    "types": [
+      {
+        "name": "ChartConfig",
+        "kind": "type",
+        "file": "site/src/components/ui/chart.tsx",
+        "line": 9,
+        "exported": true
+      },
+      {
+        "name": "Action",
+        "kind": "type",
+        "file": "site/src/hooks/use-toast.ts",
+        "line": 34,
+        "exported": false
+      },
+      {
+        "name": "ActionType",
+        "kind": "type",
+        "file": "site/src/hooks/use-toast.ts",
+        "line": 32,
+        "exported": false
+      },
+      {
+        "name": "CarouselApi",
+        "kind": "type",
+        "file": "site/src/components/ui/carousel.tsx",
+        "line": 10,
+        "exported": false
+      },
+      {
+        "name": "CarouselContextProps",
+        "kind": "type",
+        "file": "site/src/components/ui/carousel.tsx",
+        "line": 22,
+        "exported": false
+      },
+      {
+        "name": "CarouselOptions",
+        "kind": "type",
+        "file": "site/src/components/ui/carousel.tsx",
+        "line": 12,
+        "exported": false
+      },
+      {
+        "name": "CarouselPlugin",
+        "kind": "type",
+        "file": "site/src/components/ui/carousel.tsx",
+        "line": 13,
+        "exported": false
+      },
+      {
+        "name": "CarouselProps",
+        "kind": "type",
+        "file": "site/src/components/ui/carousel.tsx",
+        "line": 15,
+        "exported": false
+      },
+      {
+        "name": "ChartContextProps",
+        "kind": "type",
+        "file": "site/src/components/ui/chart.tsx",
+        "line": 19,
+        "exported": false
+      },
+      {
+        "name": "FormFieldContextValue",
+        "kind": "type",
+        "file": "site/src/components/ui/form.tsx",
+        "line": 18,
+        "exported": false
+      },
+      {
+        "name": "FormItemContextValue",
+        "kind": "type",
+        "file": "site/src/components/ui/form.tsx",
+        "line": 67,
+        "exported": false
+      },
+      {
+        "name": "PaginationLinkProps",
+        "kind": "type",
+        "file": "site/src/components/ui/pagination.tsx",
+        "line": 37,
+        "exported": false
+      },
+      {
+        "name": "Permissions",
+        "kind": "type",
+        "file": "dashboard/frontend/src/context/AuthContext.tsx",
+        "line": 13,
+        "exported": false
+      },
+      {
+        "name": "Resources",
+        "kind": "type",
+        "file": "dashboard/frontend/src/pages/Roles.tsx",
+        "line": 13,
+        "exported": false
+      },
+      {
+        "name": "RunStatus",
+        "kind": "type",
+        "file": "dashboard/frontend/src/pages/Routines.tsx",
+        "line": 114,
+        "exported": false
+      },
+      {
+        "name": "SidebarContextProps",
+        "kind": "type",
+        "file": "site/src/components/ui/sidebar.tsx",
+        "line": 35,
+        "exported": false
+      },
+      {
+        "name": "SortDir",
+        "kind": "type",
+        "file": "dashboard/frontend/src/pages/Routines.tsx",
+        "line": 113,
+        "exported": false
+      },
+      {
+        "name": "SortKey",
+        "kind": "type",
+        "file": "dashboard/frontend/src/pages/Routines.tsx",
+        "line": 112,
+        "exported": false
+      },
+      {
+        "name": "Tab",
+        "kind": "type",
+        "file": "dashboard/frontend/src/pages/MemPalace.tsx",
+        "line": 49,
+        "exported": false
+      },
+      {
+        "name": "Toast",
+        "kind": "type",
+        "file": "site/src/hooks/use-toast.ts",
+        "line": 140,
+        "exported": false
+      },
+      {
+        "name": "ToasterProps",
+        "kind": "type",
+        "file": "site/src/components/ui/sonner.tsx",
+        "line": 6,
+        "exported": false
+      },
+      {
+        "name": "ToasterToast",
+        "kind": "type",
+        "file": "site/src/hooks/use-toast.ts",
+        "line": 11,
+        "exported": false
+      },
+      {
+        "name": "UseCarouselParameters",
+        "kind": "type",
+        "file": "site/src/components/ui/carousel.tsx",
+        "line": 11,
+        "exported": false
+      }
+    ],
+    "enums": []
+  },
+  "publicAPI": [
+    {
+      "name": "activate",
+      "kind": "function",
+      "file": "dashboard/backend/licensing.py",
+      "line": 155,
+      "exported": true
+    },
+    {
+      "name": "add_source",
+      "kind": "function",
+      "file": "dashboard/backend/routes/mempalace.py",
+      "line": 169,
+      "exported": true
+    },
+    {
+      "name": "all_platforms_with_accounts",
+      "kind": "function",
+      "file": "social-auth/env_manager.py",
+      "line": 248,
+      "exported": true
+    },
+    {
+      "name": "api_agents_active",
+      "kind": "function",
+      "file": "dashboard/backend/app.py",
+      "line": 193,
+      "exported": true
+    },
+    {
+      "name": "api_version",
+      "kind": "function",
+      "file": "dashboard/backend/app.py",
+      "line": 187,
+      "exported": true
+    },
+    {
+      "name": "api_version_check",
+      "kind": "function",
+      "file": "dashboard/backend/app.py",
+      "line": 221,
+      "exported": true
+    },
+    {
+      "name": "ask",
+      "kind": "function",
+      "file": "setup.py",
+      "line": 100,
+      "exported": true
+    },
+    {
+      "name": "ask_bool",
+      "kind": "function",
+      "file": "setup.py",
+      "line": 106,
+      "exported": true
+    },
+    {
+      "name": "ask_multi",
+      "kind": "function",
+      "file": "setup.py",
+      "line": 114,
+      "exported": true
+    },
+    {
+      "name": "audit",
+      "kind": "function",
+      "file": "dashboard/backend/models.py",
+      "line": 408,
+      "exported": true
+    },
+    {
+      "name": "AuditLog",
+      "kind": "class",
+      "file": "dashboard/backend/models.py",
+      "line": 48,
+      "exported": true
+    },
+    {
+      "name": "auth_middleware",
+      "kind": "function",
+      "file": "dashboard/backend/app.py",
+      "line": 87,
+      "exported": true
+    },
+    {
+      "name": "AuthProvider",
+      "kind": "function",
+      "file": "dashboard/frontend/src/context/AuthContext.tsx",
+      "line": 34,
+      "exported": true
+    },
+    {
+      "name": "auto_register_if_needed",
+      "kind": "function",
+      "file": "dashboard/backend/licensing.py",
+      "line": 258,
+      "exported": true
+    },
+    {
+      "name": "backup_config",
+      "kind": "function",
+      "file": "dashboard/backend/routes/backups.py",
+      "line": 162,
+      "exported": true
+    },
+    {
+      "name": "backup_local",
+      "kind": "function",
+      "file": "backup.py",
+      "line": 155,
+      "exported": true
+    },
+    {
+      "name": "backup_s3_upload",
+      "kind": "function",
+      "file": "backup.py",
+      "line": 339,
+      "exported": true
+    },
+    {
+      "name": "backup_status",
+      "kind": "function",
+      "file": "dashboard/backend/routes/backups.py",
+      "line": 88,
+      "exported": true
+    },
+    {
+      "name": "BadgeProps",
+      "kind": "interface",
+      "file": "site/src/components/ui/badge.tsx",
+      "line": 33,
+      "exported": true
+    },
+    {
+      "name": "banner",
+      "kind": "function",
+      "file": "setup.py",
+      "line": 26,
+      "exported": true
+    },
+    {
+      "name": "banner",
+      "kind": "function",
+      "file": "backup.py",
+      "line": 64,
+      "exported": true
+    },
+    {
+      "name": "banner",
+      "kind": "function",
+      "file": "ADWs/runner.py",
+      "line": 303,
+      "exported": true
+    },
+    {
+      "name": "browse",
+      "kind": "function",
+      "file": "dashboard/backend/routes/files.py",
+      "line": 31,
+      "exported": true
+    },
+    {
+      "name": "ButtonProps",
+      "kind": "interface",
+      "file": "site/src/components/ui/button.tsx",
+      "line": 45,
+      "exported": true
+    },
+    {
+      "name": "callback",
+      "kind": "function",
+      "file": "social-auth/auth/youtube.py",
+      "line": 83,
+      "exported": true
+    },
+    {
+      "name": "callback",
+      "kind": "function",
+      "file": "social-auth/auth/twitter.py",
+      "line": 69,
+      "exported": true
+    },
+    {
+      "name": "callback",
+      "kind": "function",
+      "file": "social-auth/auth/twitch.py",
+      "line": 96,
+      "exported": true
+    },
+    {
+      "name": "callback",
+      "kind": "function",
+      "file": "social-auth/auth/tiktok.py",
+      "line": 37,
+      "exported": true
+    },
+    {
+      "name": "callback",
+      "kind": "function",
+      "file": "social-auth/auth/linkedin.py",
+      "line": 45,
+      "exported": true
+    },
+    {
+      "name": "callback",
+      "kind": "function",
+      "file": "social-auth/auth/instagram.py",
+      "line": 46,
+      "exported": true
+    }
+  ],
+  "dependencies": {
+    "mostImported": [
+      {
+        "file": "dashboard/frontend/src/lib/api.ts",
+        "importedBy": 25,
+        "description": "Shared library code"
+      },
+      {
+        "file": "dashboard/frontend/src/context/AuthContext.tsx",
+        "importedBy": 6
+      },
+      {
+        "file": "dashboard/frontend/src/components/Markdown.tsx",
+        "importedBy": 6,
+        "description": "UI components"
+      },
+      {
+        "file": "site/src/App.tsx",
+        "importedBy": 1,
+        "description": "Source code root"
+      },
+      {
+        "file": "site/src/index.css",
+        "importedBy": 1,
+        "description": "src module exports"
+      },
+      {
+        "file": "dashboard/frontend/src/index.css",
+        "importedBy": 1,
+        "description": "src module exports"
+      },
+      {
+        "file": "dashboard/frontend/src/App.tsx",
+        "importedBy": 1,
+        "description": "Source code root"
+      },
+      {
+        "file": "dashboard/frontend/src/components/Sidebar.tsx",
+        "importedBy": 1,
+        "description": "UI components"
+      },
+      {
+        "file": "dashboard/frontend/src/pages/Overview.tsx",
+        "importedBy": 1,
+        "description": "Page components (Next.js/Nuxt)"
+      },
+      {
+        "file": "dashboard/frontend/src/pages/Reports.tsx",
+        "importedBy": 1,
+        "description": "Page components (Next.js/Nuxt)"
+      },
+      {
+        "file": "dashboard/frontend/src/pages/Agents.tsx",
+        "importedBy": 1,
+        "description": "Page components (Next.js/Nuxt)"
+      },
+      {
+        "file": "dashboard/frontend/src/pages/AgentDetail.tsx",
+        "importedBy": 1,
+        "description": "Page components (Next.js/Nuxt)"
+      },
+      {
+        "file": "dashboard/frontend/src/pages/Routines.tsx",
+        "importedBy": 1,
+        "description": "Page components (Next.js/Nuxt)"
+      },
+      {
+        "file": "dashboard/frontend/src/pages/Skills.tsx",
+        "importedBy": 1,
+        "description": "Page components (Next.js/Nuxt)"
+      },
+      {
+        "file": "dashboard/frontend/src/pages/SkillDetail.tsx",
+        "importedBy": 1,
+        "description": "Page components (Next.js/Nuxt)"
+      },
+      {
+        "file": "dashboard/frontend/src/pages/Costs.tsx",
+        "importedBy": 1,
+        "description": "Page components (Next.js/Nuxt)"
+      },
+      {
+        "file": "dashboard/frontend/src/pages/Integrations.tsx",
+        "importedBy": 1,
+        "description": "Page components (Next.js/Nuxt)"
+      },
+      {
+        "file": "dashboard/frontend/src/pages/Config.tsx",
+        "importedBy": 1,
+        "description": "Page components (Next.js/Nuxt)"
+      },
+      {
+        "file": "dashboard/frontend/src/pages/Templates.tsx",
+        "importedBy": 1,
+        "description": "Page components (Next.js/Nuxt)"
+      },
+      {
+        "file": "dashboard/frontend/src/pages/Scheduler.tsx",
+        "importedBy": 1,
+        "description": "Page components (Next.js/Nuxt)"
+      }
+    ]
+  },
+  "stats": {
+    "totalSymbols": 447,
+    "exportedSymbols": 239,
+    "analysisTimeMs": 634
+  },
+  "keyFiles": [
+    {
+      "path": "dashboard/frontend/src/main.tsx",
+      "description": "Source code root",
+      "category": "entrypoint"
+    },
+    {
+      "path": "site/src/main.tsx",
+      "description": "Source code root",
+      "category": "entrypoint"
+    },
+    {
+      "path": "dashboard/frontend/eslint.config.js",
+      "description": "Tool configuration",
+      "category": "config"
+    },
+    {
+      "path": "dashboard/frontend/tsconfig.app.json",
+      "description": "TypeScript configuration",
+      "category": "config"
+    },
+    {
+      "path": "dashboard/frontend/tsconfig.json",
+      "description": "TypeScript configuration",
+      "category": "config"
+    },
+    {
+      "path": "dashboard/frontend/tsconfig.node.json",
+      "description": "TypeScript configuration",
+      "category": "config"
+    },
+    {
+      "path": "dashboard/frontend/vite.config.ts",
+      "description": "Tool configuration",
+      "category": "config"
+    },
+    {
+      "path": "site/scripts/tsconfig.json",
+      "description": "TypeScript configuration",
+      "category": "config"
+    },
+    {
+      "path": "site/tsconfig.base.json",
+      "description": "TypeScript configuration",
+      "category": "config"
+    },
+    {
+      "path": "site/tsconfig.json",
+      "description": "TypeScript configuration",
+      "category": "config"
+    },
+    {
+      "path": "site/vite.config.ts",
+      "description": "Tool configuration",
+      "category": "config"
+    },
+    {
+      "path": "site/src/lib/utils.ts",
+      "description": "Utility functions",
+      "category": "util"
+    }
+  ],
+  "navigation": {
+    "tests": "src/**/*.test.ts",
+    "config": [
+      "package.json",
+      "tsconfig.json",
+      "eslint.config.js",
+      "vite.config.ts"
+    ],
+    "types": [
+      "site/src/env.d.ts"
+    ],
+    "mainLogic": [
+      "src"
+    ]
+  }
+}
